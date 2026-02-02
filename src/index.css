@@ -66,3 +66,25 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+.main-container{
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.box-container{
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+.box1{
+  width: 70px;
+  height: 70px;
+  background-color: #f9f9f9;
+  color: #0a0808;
+}
+.box2{
+  width: 70px;
+  height: 70px;
+  background-color: #0a0808;
+}
